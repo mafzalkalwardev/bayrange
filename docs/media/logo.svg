@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Bayrange logo">
+  <rect width="128" height="128" rx="22" fill="#1F3D2B"/>
+  <rect x="18" y="22" width="92" height="84" rx="8" fill="#F4F0E6"/>
+  <rect x="18" y="22" width="10" height="84" rx="4" fill="#2A5238"/>
+  <rect x="21" y="48" width="5" height="2" rx="1" fill="#E3A008"/>
+  <rect x="21" y="54" width="5" height="2" rx="1" fill="#E3A008"/>
+  <rect x="21" y="60" width="5" height="2" rx="1" fill="#E3A008"/>
+  <g fill="none" stroke="#1C1915" stroke-width="1.2" stroke-linecap="round">
+    <path d="M38 58 L46 46 L56 50 L62 40 L54 36 L44 40 Z"/>
+    <path d="M38 58 L42 70 L52 74 L62 66 L56 50"/>
+    <path d="M42 70 L38 58"/>
+    <path d="M78 42 L88 36 L98 42 L104 52 L96 60 L86 56 L78 48 Z"/>
+    <path d="M88 36 L92 28 L100 32"/>
+    <path d="M96 60 L108 68 L100 76 L90 72 L86 56"/>
+    <path d="M100 76 L108 68"/>
+  </g>
+  <g fill="#1C1915">
+    <circle cx="38" cy="58" r="2.2"/>
+    <circle cx="46" cy="46" r="2.2"/>
+    <circle cx="56" cy="50" r="2.2"/>
+    <circle cx="62" cy="40" r="2.2"/>
+    <circle cx="54" cy="36" r="2.2"/>
+    <circle cx="44" cy="40" r="2.2"/>
+    <circle cx="42" cy="70" r="2.2"/>
+    <circle cx="52" cy="74" r="2.2"/>
+    <circle cx="62" cy="66" r="2.2"/>
+    <circle cx="78" cy="42" r="2.2"/>
+    <circle cx="88" cy="36" r="2.2"/>
+    <circle cx="98" cy="42" r="2.2"/>
+    <circle cx="104" cy="52" r="2.2"/>
+    <circle cx="96" cy="60" r="2.2"/>
+    <circle cx="86" cy="56" r="2.2"/>
+    <circle cx="78" cy="48" r="2.2"/>
+    <circle cx="92" cy="28" r="2.2"/>
+    <circle cx="100" cy="32" r="2.2"/>
+    <circle cx="108" cy="68" r="2.2"/>
+    <circle cx="100" cy="76" r="2.2"/>
+    <circle cx="90" cy="72" r="2.2"/>
+  </g>
+  <path d="M58 70 C66 62 70 52 78 46 C84 42 90 58 96 60" fill="none" stroke="#E3A008" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#E3A008">
+    <path d="M58 70 l2.2 5.2 a2.4 2.4 0 1 1-4.4 0 z"/>
+    <path d="M78 40 l2.2 5.2 a2.4 2.4 0 1 1-4.4 0 z"/>
+    <path d="M96 54 l2.2 5.2 a2.4 2.4 0 1 1-4.4 0 z"/>
+  </g>
+</svg>
