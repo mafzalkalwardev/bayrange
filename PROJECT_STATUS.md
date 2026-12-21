@@ -13,8 +13,8 @@ live: https://mafzalkalwardev.github.io/bayrange/
 - [x] 6 review done
 - [x] 7 media done
 - [x] 8 readme done
-- [ ] 9 ship
-- [ ] 10 closeout
+- [x] 9 ship done — https://mafzalkalwardev.github.io/bayrange/ and release v0.1.0
+- [x] 10 closeout done — issues #1 and #2 closed. Graphify skipped: `graphify` is not on PATH, and `gsd-tools.cjs graphify build` cannot load its package.json.
 
 ## Notes
 
@@ -22,5 +22,4 @@ live: https://mafzalkalwardev.github.io/bayrange/
 - The Indus VPS browser for this project is separate from Laneora and from CyberUnity. Display :98, VNC 5902, and noVNC 6081 belong to Routelix. CyberUnity keeps display :97, CDP 9335, VNC 5903, noVNC 6082, and wg1. This project uses display :96, CDP 127.0.0.1:9336, VNC 127.0.0.1:5904, and noVNC 127.0.0.1:6083. Nginx on the Bayrange hostname proxies 6083.
 - WireGuard wg2 is inside network namespace `bayrange` with Table=off. The host default route stays on enp0s6. Laneora stays on wg0.
 - The VNC password is not stored in this repository.
-- 2026-11-30 — README.md added before phase 8's screenshots. Image lines are omitted until those files exist. Site metadata waits for the planner pages.
-- 2026-11-30 — Logo is `docs/media/logo.png`, `docs/media/logo.svg`, and `docs/media/og.png`. App icon is `app/icon.png`. Phone, desktop, GIF, and demo video are still absent because the planner UI is not built.
+- 2026-12-21 — Logo, phone, desktop, GIF, workflow image, and demo video are in `docs/media/`. The operator browser remains https://bayrange.89.168.127.135.nip.io/vnc.html .
