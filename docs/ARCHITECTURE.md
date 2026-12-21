@@ -1,8 +1,8 @@
 # Architecture
 
-The planner runs in the browser. A planner loads two network JSON files and a vulnerability list. A small core joins the nodes, scores paths, and applies a patch. The page draws the joined range and the ledger. There is no database in the first slice.
+The planner runs in the browser. `lib/sample.ts` holds the east yard and west pier exports. `lib/range.ts` joins them, scores five paths, and drops a vulnerability weight when it is patched. `components/Planner.tsx` draws the sheet. There is no database.
 
-Tests for the join, the path score, and the patch live next to that core once phase 4 adds it.
+Tests for the join, the path score, and the patch live in `lib/range.test.ts`.
 
 The operator's Chromium is a separate process on the Indus VPS. It runs as `bayrange-chrome` with profile `/opt/bayrange-chrome/profile`, on X display `:96`, inside network namespace `bayrange`. That namespace owns WireGuard `wg2`. The host default route is not the tunnel.
 

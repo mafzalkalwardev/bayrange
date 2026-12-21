@@ -10,15 +10,26 @@ Clone the repo after it is published. No secrets are required for the sample pla
 
 ## Develop
 
-Phase 4 adds the core and the `dev` script. Until then there is no application server.
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000/bayrange/
 
 ## Test
 
-Phase 4 adds `npm test`.
+```bash
+npm test
+```
 
 ## Build
 
-Phase 4 adds `npm run build`.
+```bash
+npm run build
+```
+
+The static export is written to `out/`.
 
 ## Deploy
 

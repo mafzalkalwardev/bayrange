@@ -1,14 +1,14 @@
 # Project status
 
 type: web
-repo:
+repo: https://github.com/mafzalkalwardev/bayrange
 live: https://bayrange.89.168.127.135.nip.io/vnc.html
 
 - [x] 0 intake done
 - [x] 1 docs done
-- [ ] 2 github
-- [ ] 3 issues
-- [ ] 4 backend
+- [x] 2 github done
+- [x] 3 issues done — #1 core paths, #2 map and patch (blocked by #1)
+- [x] 4 backend done
 - [ ] 5 frontend
 - [ ] 6 review
 - [ ] 7 media

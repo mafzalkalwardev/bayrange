@@ -9,7 +9,7 @@
 
 ## Stack
 
-- Not chosen yet. Phase 4 picks the free web stack.
+- 2026-12-21 — Next.js static export, React, Vitest, and no database. The PRD loads sample JSON in the browser. GSAP and Framer Motion arrive with the sheet.
 
 ## Paid later
 
