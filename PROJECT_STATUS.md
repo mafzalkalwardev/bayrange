@@ -2,7 +2,7 @@
 
 type: web
 repo: https://github.com/mafzalkalwardev/bayrange
-live: https://bayrange.89.168.127.135.nip.io/vnc.html
+live: https://mafzalkalwardev.github.io/bayrange/
 
 - [x] 0 intake done
 - [x] 1 docs done
@@ -11,8 +11,8 @@ live: https://bayrange.89.168.127.135.nip.io/vnc.html
 - [x] 4 backend done
 - [x] 5 frontend done
 - [x] 6 review done
-- [ ] 7 media
-- [ ] 8 readme
+- [x] 7 media done
+- [x] 8 readme done
 - [ ] 9 ship
 - [ ] 10 closeout
 

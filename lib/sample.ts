@@ -6,11 +6,11 @@ export const eastRange: RangeExport = {
   id: "east",
   name: "East yard",
   nodes: [
-    { id: "gate", name: "Yard gate", range: "east", x: 12, y: 50 },
-    { id: "badge", name: "Badge reader", range: "east", x: 28, y: 32 },
-    { id: "camera", name: "Yard camera", range: "east", x: 28, y: 70 },
-    { id: "historian", name: "Historian", range: "east", x: 44, y: 50 },
-    { id: "hmi", name: "Ferry HMI", range: "east", x: 40, y: 18 },
+    { id: "gate", name: "Yard gate", range: "east", x: 8, y: 58 },
+    { id: "badge", name: "Badge reader", range: "east", x: 22, y: 34 },
+    { id: "camera", name: "Yard camera", range: "east", x: 22, y: 82 },
+    { id: "historian", name: "Historian", range: "east", x: 40, y: 58 },
+    { id: "hmi", name: "Ferry HMI", range: "east", x: 34, y: 14 },
   ],
   links: [
     { source: "gate", target: "badge" },
@@ -32,10 +32,10 @@ export const westRange: RangeExport = {
   id: "west",
   name: "West pier",
   nodes: [
-    { id: "jump", name: "Pier jump box", range: "west", x: 62, y: 50 },
-    { id: "plc", name: "Winch PLC", range: "west", x: 78, y: 32 },
-    { id: "relay", name: "Pier relay", range: "west", x: 78, y: 70 },
-    { id: "sensor", name: "Load sensor", range: "west", x: 90, y: 50 },
+    { id: "jump", name: "Jump box", range: "west", x: 62, y: 58 },
+    { id: "plc", name: "Winch PLC", range: "west", x: 80, y: 34 },
+    { id: "relay", name: "Pier relay", range: "west", x: 80, y: 82 },
+    { id: "sensor", name: "Load sensor", range: "west", x: 94, y: 58 },
   ],
   links: [
     { source: "jump", target: "plc" },

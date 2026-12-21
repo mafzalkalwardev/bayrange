@@ -70,13 +70,13 @@ export function Planner() {
     <div className="sheet">
       <aside className="ledger">
         <h1>Bayrange</h1>
-        <p className="lede">Five paths on the joined ferry yard. Select a row to mark it on the sheet.</p>
+        <p className="lede">Select a row to mark that path on the sheet.</p>
         <ol className="path-list">
           {paths.map((path, index) => (
             <motion.li
               key={path.nodes.join(">")}
               layout
-              initial={reduce ? false : { opacity: 0, y: 8 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: reduce ? 0 : 0.25 }}
             >
@@ -94,6 +94,14 @@ export function Planner() {
         </ol>
       </aside>
       <section className="stage">
+        <div className="answers">
+          <h2>What is Bayrange?</h2>
+          <p>
+            Bayrange is a planning desk for an exercise planner who already holds two cyber-range exports and a
+            vulnerability list. It joins those networks onto one sheet, lists the five highest-risk paths, and shows
+            how the scores change when one vulnerability is marked patched.
+          </p>
+        </div>
         <div className="map-head">
           <h2>{scenarioName}</h2>
         </div>
@@ -124,6 +132,18 @@ export function Planner() {
         <div className="summary">
           <h2>Trainee brief</h2>
           <p>{traineeSummary(scenarioName, paths, names)}</p>
+        </div>
+        <div className="answers">
+          <h2>What can Bayrange do?</h2>
+          <p>
+            It joins the sample ranges, marks the nodes that carry an open vulnerability on the five paths, and
+            recalculates those scores after a patch. The trainee brief names the Ferry yard exercise.
+          </p>
+          <h2>Who is Bayrange for?</h2>
+          <p>
+            An exercise planner builds the scenario, a trainee reads the paths and the effect of a patch, and an
+            operator signs in by hand in the project browser.
+          </p>
         </div>
       </section>
     </div>
@@ -176,7 +196,16 @@ function RangeMap({
         <g key={node.id} data-range={node.range} transform={`translate(${node.x} ${node.y})`}>
           {critical.has(node.id) ? <circle r="4.2" fill="none" stroke="#e3a008" strokeWidth="0.8" /> : null}
           <circle r="2.1" fill={critical.has(node.id) ? "#e3a008" : "#1f3d2b"} />
-          <text y="6.2" textAnchor="middle" fontSize="3.1" fill="#1c1915">
+          <text
+            y="-5.4"
+            textAnchor={node.x > 86 ? "end" : node.x < 12 ? "start" : "middle"}
+            fontSize="3.2"
+            fill="#1c1915"
+            stroke="#efe8d8"
+            strokeWidth="0.45"
+            paintOrder="stroke"
+            fontFamily="Literata, Georgia, serif"
+          >
             {node.name}
           </text>
         </g>

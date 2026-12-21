@@ -2,33 +2,32 @@
   <img src="docs/media/logo.png" alt="Bayrange logo: two range networks joined by amber pins on an olive map" width="128">
 </p>
 
-<h1 align="center">Bayrange</h1>
+# Bayrange
 
-<p align="center">A field desk that joins two cyber-range networks, ranks the dangerous paths, and shows what a patch changes.</p>
+A field desk that joins two cyber-range networks, ranks the dangerous paths, and shows what a patch changes.
 
-<p align="center">
-  <a href="LICENSE.md"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1F3D2B?style=for-the-badge&labelColor=1C1915"></a>
-  <a href="https://bayrange.89.168.127.135.nip.io/vnc.html"><img alt="Live operator browser" src="https://img.shields.io/badge/live-operator%20browser-E3A008?style=for-the-badge&labelColor=1C1915&logo=googlechrome&logoColor=F4F0E6"></a>
-  <a href="https://github.com/mafzalkalwardev/bayrange"><img alt="GitHub repository" src="https://img.shields.io/badge/github-mafzalkalwardev-1F3D2B?style=for-the-badge&labelColor=1C1915&logo=github&logoColor=F4F0E6"></a>
-  <img alt="Range map" src="https://img.shields.io/badge/desk-range%20map-F4F0E6?style=for-the-badge&labelColor=1F3D2B">
-  <img alt="Five scored paths" src="https://img.shields.io/badge/paths-five%20scored-1F3D2B?style=for-the-badge&labelColor=1C1915">
-  <img alt="A patch updates the score" src="https://img.shields.io/badge/patch-score%20update-E3A008?style=for-the-badge&labelColor=1C1915">
+<p>
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=fff">
+  <img alt="React" src="https://img.shields.io/badge/React-000?logo=react&logoColor=fff">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-000?logo=typescript&logoColor=fff">
+  <img alt="GSAP" src="https://img.shields.io/badge/GSAP-000?logo=greensock&logoColor=fff">
 </p>
 
-**Live:** https://bayrange.89.168.127.135.nip.io/vnc.html
+**Live:** https://mafzalkalwardev.github.io/bayrange/
+
+**Operator browser:** https://bayrange.89.168.127.135.nip.io/vnc.html
 
 ## What it does
 
-Bayrange is a planning desk for exercise planners who already have two cyber-range network exports and a vulnerability list. It joins those networks into one sheet, lists the five highest-risk paths, and shows how the scores change after a vulnerability is marked patched. Trainees read the summary. Planners work from exported files, and the operator signs in by hand in the project browser.
+Bayrange is a planning desk for an exercise planner who already holds two cyber-range exports and a vulnerability list. It joins those networks onto one sheet, lists the five highest-risk paths, and shows how the scores change when one vulnerability is marked patched.
 
 ## What it can do
 
-- Join two network models and a vulnerability list into one range sheet.
-- Mark the nodes that sit on the highest-risk paths.
-- List five attack paths with a risk score.
-- Recalculate the scores when one vulnerability is marked patched.
-- Give a trainee a plain-language summary of the scenario.
-- Open the operator Chromium on its own display, separate from Laneora.
+- Join the east yard and west pier sample ranges, including the one federation link.
+- List five scored paths and mark the nodes that carry an open vulnerability on those paths.
+- Patch one vulnerability and show the new scores.
+- Give a trainee a brief that names the Ferry yard exercise.
+- Keep the operator Chromium on its own display, profile, and San Francisco tunnel.
 
 ## Who made it
 
@@ -36,55 +35,54 @@ Muhammad Afzal Kalwar ([@mafzalkalwardev](https://github.com/mafzalkalwardev)) b
 
 ## Screenshots
 
-Screenshots are added when the planner interface is in the repository. The live link above opens the operator browser.
+| Phone | Desktop |
+| --- | --- |
+| ![Phone view of the Bayrange ledger and range map](docs/media/phone.png) | ![Desktop view of the Bayrange ledger and range map](docs/media/desktop.png) |
 
 ## Working software
 
-The operator browser is running. Open the live link, choose Connect, and enter the VNC password kept on the server. The password is not stored in this repository.
+![Demo of selecting a path and patching a vulnerability](docs/media/demo.gif)
+
+[Watch the run](docs/media/demo.mp4)
 
 ## Workflow
 
-```mermaid
-flowchart LR
-  planner[Planner] --> loadFiles[LoadTwoNetworks]
-  loadFiles --> joinRange[JoinRange]
-  joinRange --> scorePaths[ScorePaths]
-  scorePaths --> ledger[ShowLedgerAndMap]
-  ledger --> patchNode[PatchOneVulnerability]
-  patchNode --> scorePaths
-```
+![Workflow from loading two networks to patching one vulnerability](docs/media/workflow.png)
 
 ## How to run
 
-The planner application is not in this repository yet, so there is no `package.json` and no `npm run dev`.
+Node.js 22. From a clone:
 
-The operator browser is already running:
+```bash
+npm install
+npm run dev
+npm test
+npm run build
+```
 
-1. Open https://bayrange.89.168.127.135.nip.io/vnc.html
-2. Click Connect.
-3. Enter the VNC password from the server file `/root/bayrange-vnc.password`.
+`npm run dev` serves http://localhost:3000/bayrange/ . `npm test` runs Vitest. `npm run build` writes the static site to `out/`. Details are in `docs/RUNBOOK.md`.
 
-Details are in `docs/RUNBOOK.md`.
+The operator browser is already running. Open https://bayrange.89.168.127.135.nip.io/vnc.html , click Connect, and enter the VNC password from `/root/bayrange-vnc.password` on the server. That password is not in git.
 
 ## Project discovery
 
 ### What is Bayrange?
 
-Bayrange is a planning desk for exercise planners who already have two cyber-range network exports and a vulnerability list. It joins those networks into one sheet, lists the five highest-risk paths, and shows how the scores change after a vulnerability is marked patched. Trainees read the summary.
+Bayrange is a planning desk for an exercise planner who already holds two cyber-range exports and a vulnerability list. It joins those networks onto one sheet, lists the five highest-risk paths, and shows how the scores change when one vulnerability is marked patched.
 
 ### What can Bayrange do?
 
-Bayrange joins two network models with a vulnerability list, marks the nodes on the highest-risk paths, and lists five scored attack paths. Marking one vulnerability patched updates those scores. A trainee can read a plain-language summary. The operator uses a separate Chromium on the Indus VPS and signs in by hand.
+Bayrange joins the sample ranges, marks the nodes that carry an open vulnerability on the five paths, and recalculates those scores after a patch. The trainee brief names the Ferry yard exercise. The operator uses a separate Chromium on the Indus VPS and signs in by hand.
 
 ### Who is Bayrange for?
 
 Bayrange is for an exercise planner who builds a scenario, a trainee who reads the paths and the effect of a patch, and an operator who signs in through the project browser.
 
-**SEO:** The document title is Bayrange. The description is the one-sentence summary at the top of this file. The canonical URL for the operator browser is https://bayrange.89.168.127.135.nip.io/vnc.html. The quotable facts are the three answers above. Site files for Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, and `llms.txt` are added with the planner pages.
+**SEO:** The document title is Bayrange. The description is the one-sentence summary at the top of this file. The canonical URL is https://mafzalkalwardev.github.io/bayrange/ . The Open Graph image is `docs/media/og.png`. The page includes `SoftwareApplication` JSON-LD, `sitemap.xml`, `robots.txt`, and `llms.txt`.
 
-**AEO:** The three questions above are the quotable answers. They are stored as text in this README.
+**AEO:** The three questions above are the quotable answers. They are stored as text in this README and on the planner page.
 
-**GEO:** Bayrange is the project. The repository is https://github.com/mafzalkalwardev/bayrange. The creator is Muhammad Afzal Kalwar (`mafzalkalwardev`).
+**GEO:** Bayrange is the project. The repository is https://github.com/mafzalkalwardev/bayrange . The creator is Muhammad Afzal Kalwar (`mafzalkalwardev`).
 
 ## License
 

@@ -1,0 +1,6 @@
+Bayrange is a planning desk for an exercise planner who already holds two cyber-range exports and a vulnerability list. It joins those networks onto one sheet, lists the five highest-risk paths, and shows how the scores change when one vulnerability is marked patched.
+
+The planner is at https://mafzalkalwardev.github.io/bayrange/
+The source is https://github.com/mafzalkalwardev/bayrange
+Muhammad Afzal Kalwar (mafzalkalwardev) built it.
+The operator browser is separate: https://bayrange.89.168.127.135.nip.io/vnc.html

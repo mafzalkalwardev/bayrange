@@ -33,9 +33,9 @@ The static export is written to `out/`.
 
 ## Deploy
 
-Not deployed. The operator browser is the part that is already running.
+GitHub Pages serves the static export at https://mafzalkalwardev.github.io/bayrange/ . The workflow is `.github/workflows/pages.yml`.
 
-Open this from any network:
+The operator browser is separate. Open this from any network:
 
 https://bayrange.89.168.127.135.nip.io/vnc.html
 
