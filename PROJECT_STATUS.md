@@ -10,7 +10,7 @@ live: https://bayrange.89.168.127.135.nip.io/vnc.html
 - [x] 3 issues done — #1 core paths, #2 map and patch (blocked by #1)
 - [x] 4 backend done
 - [x] 5 frontend done
-- [ ] 6 review
+- [x] 6 review done
 - [ ] 7 media
 - [ ] 8 readme
 - [ ] 9 ship
